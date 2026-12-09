@@ -37,4 +37,16 @@ Hobbies: Coding, Automation, Music
 <samp>typescript &nbsp; javascript &nbsp; python &nbsp; node &nbsp; git &nbsp; linux &nbsp; termux</samp>
 <br/>
 <br/>
+<!-- Profile Summary Cards — digenerate otomatis tiap jam oleh GitHub Actions -->
+<img src="./profile-summary-card-output/dark/0-profile-details.svg" width="780" alt="Profile details"/>
+<br/>
+<img src="./profile-summary-card-output/dark/3-stats.svg" width="380" alt="Stats"/>
+<img src="./profile-summary-card-output/dark/1-repos-per-language.svg" width="380" alt="Repos per language"/>
+<br/>
+<img src="./profile-summary-card-output/dark/2-most-commit-language.svg" width="380" alt="Most commit language"/>
+<img src="./profile-summary-card-output/dark/4-productive-time.svg" width="380" alt="Productive time"/>
+<br/>
+
+<br/>
+<br/>
 </div>
